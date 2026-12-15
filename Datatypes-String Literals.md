@@ -9,7 +9,16 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+```
+men_stepped_on_the_moon = input("Enter a value: ")
+print(men_stepped_on_the_moon)
+```
 
 ## Output
+```
+Enter a value: 12
+12
+```
 
 ## Result
+The Python program to read a string input from the user, store it in the variable men_stepped_on_the_moon, and display its value was successfully executed, and the output was verified.
