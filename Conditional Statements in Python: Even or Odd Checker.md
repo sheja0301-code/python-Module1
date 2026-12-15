@@ -12,28 +12,18 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-a = int (input("Enter a number :"))
+```
+a = int(input("Enter a number:"))
 
-if a%2==0:
-
-    print("Even")
-    
+if a > 0:
+    print("Positive")
 else:
-
-    print("Odd")
-
+    print("Negative")
+```
 ## Output
-RUN 1:
-
-Enter a number: 12
-
-Even
-
-RUN 2:
-
-Enter a number: 3
-
-Odd
-
+```
+Enter a number: -5
+Negative
+```
 ## Result
 Thus, the Python program to find whether a given number is even or odd using conditional statements has been executed successfully. The desired output was obtained and verified.
