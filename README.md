@@ -22,17 +22,17 @@ To write a Python program to check whether the given number is even or odd using
 ```python
 a = int(input("Enter a number:"))
 
-if a > 0:
-    print("Positive")
+if a % 2==0:
+    print("Even")
 else:
-    print("Negative")
+    print("Odd")
 ```
 
 ## Output
 
 ```text
-Enter a number: -5
-Negative
+Enter a number: 5
+Odd
 ```
 
 ## Result
