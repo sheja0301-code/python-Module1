@@ -15,15 +15,15 @@ To write a Python program to check whether the given number is **even** or **odd
 ```
 a = int(input("Enter a number:"))
 
-if a > 0:
-    print("Positive")
+if a % 2== 0:
+    print("Even")
 else:
-    print("Negative")
+    print("Odd")
 ```
 ## Output
 ```
-Enter a number: -5
-Negative
+Enter a number: 5
+Odd
 ```
 ## Result
 Thus, the Python program to find whether a given number is even or odd using conditional statements has been executed successfully. The desired output was obtained and verified.
