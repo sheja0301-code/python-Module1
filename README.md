@@ -182,8 +182,8 @@ print(men_stepped_on_the_moon)
 ## Output
 
 ```text
-Enter a value: 12
-12
+Enter a value: Saveetha Engineering College
+ Saveetha Engineering College
 ```
 
 ## Result
